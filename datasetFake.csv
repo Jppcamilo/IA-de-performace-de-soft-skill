@@ -1,0 +1,251 @@
+user_id,idade,genero,nivel_escolaridade,afinidade_tecnologica,horas_estudo_semana,missoes_completas,pontuacao_total,engajamento,utilizou_ia_assistente,taxa_acertos_quizzes,soft_skill_foco,hard_skill_foco,tempo_total_plataforma
+1,44,M,Pós-Graduação,Média,6.8,24,7280,Sim,Não,71,Liderança,TI Básico,552.1
+2,28,M,Ensino Médio,Baixa,17.3,22,1760,Não,Sim,51,Comunicação,Gestão,347.7
+3,52,F,Ensino Médio,Média,3.3,41,4740,Sim,Não,43,Trabalho em Equipe,Programação,209.4
+4,21,F,Ensino Superior,Média,2.2,38,7655,Sim,Sim,45,Criatividade,Escritório,350.5
+5,37,F,Ensino Técnico,Alta,10.5,32,6924,Sim,Sim,89,Resiliência,Design,540.7
+6,49,M,Ensino Técnico,Alta,14.8,14,7541,Sim,Sim,39,Liderança,Design,200.7
+7,22,Outro,Ensino Fundamental,Média,18.5,7,2957,Não,Não,14,Criatividade,TI Básico,483.2
+8,57,F,Ensino Médio,Média,15.1,12,838,Não,Sim,38,Trabalho em Equipe,Escritório,485.4
+9,41,M,Pós-Graduação,Média,6.5,3,4940,Não,Sim,35,Trabalho em Equipe,Design,582.5
+10,46,M,Ensino Superior,Média,15.7,28,5744,Sim,Não,52,Trabalho em Equipe,Gestão,478.1
+11,18,F,Ensino Fundamental,Baixa,0.8,46,5138,Sim,Não,70,Comunicação,Gestão,503.3
+12,42,M,Ensino Médio,Alta,3.9,22,6573,Sim,Sim,89,Comunicação,Escritório,518.2
+13,48,F,Ensino Superior,Alta,10.2,54,2123,Sim,Não,15,Liderança,TI Básico,445.8
+14,23,M,Ensino Fundamental,Média,8.6,10,2307,Não,Sim,43,Comunicação,Programação,325.9
+15,19,M,Ensino Médio,Alta,10.5,38,7187,Sim,Sim,94,Resiliência,Programação,339.6
+16,20,F,Ensino Médio,Alta,7.1,5,5332,Não,Sim,3,Comunicação,TI Básico,153.4
+17,25,Outro,Pós-Graduação,Média,5.4,58,4005,Sim,Sim,41,Liderança,Design,227.7
+18,33,M,Ensino Superior,Alta,11.0,47,1689,Sim,Sim,21,Liderança,Gestão,556.2
+19,29,F,Ensino Técnico,Alta,16.7,39,2470,Sim,Sim,62,Gestão de Tempo,Gestão,525.8
+20,21,M,Ensino Superior,Média,12.6,4,2970,Não,Não,73,Comunicação,Gestão,268.1
+21,52,F,Ensino Técnico,Média,11.8,16,759,Não,Sim,69,Trabalho em Equipe,Escritório,531.3
+22,59,M,Ensino Fundamental,Média,19.6,5,8258,Não,Não,17,Resiliência,Gestão,281.2
+23,40,F,Pós-Graduação,Média,9.1,55,5032,Sim,Sim,63,Comunicação,Gestão,232.3
+24,35,M,Ensino Médio,Baixa,6.8,11,6382,Não,Sim,16,Comunicação,TI Básico,400.9
+25,33,F,Ensino Médio,Alta,6.9,13,3525,Sim,Não,81,Comunicação,TI Básico,232.4
+26,43,F,Ensino Superior,Alta,4.5,53,4552,Sim,Sim,98,Comunicação,Design,203.3
+27,55,M,Ensino Superior,Média,1.7,57,4260,Sim,Sim,78,Resiliência,Programação,505.1
+28,22,F,Ensino Técnico,Baixa,10.7,10,2488,Não,Sim,20,Resiliência,Escritório,494.0
+29,30,M,Ensino Médio,Média,4.5,14,6049,Não,Não,15,Gestão de Tempo,Design,492.8
+30,58,M,Pós-Graduação,Baixa,15.3,47,1542,Sim,Não,9,Trabalho em Equipe,Programação,336.4
+31,32,F,Ensino Médio,Alta,3.4,10,6180,Sim,Não,51,Trabalho em Equipe,Design,317.4
+32,45,M,Ensino Fundamental,Baixa,1.2,18,1208,Não,Não,71,Criatividade,Escritório,585.4
+33,60,F,Ensino Superior,Alta,14.3,53,6470,Sim,Sim,93,Comunicação,Gestão,441.9
+34,37,Outro,Ensino Técnico,Baixa,0.8,45,6716,Sim,Não,79,Gestão de Tempo,Gestão,340.8
+35,51,M,Ensino Médio,Média,4.9,22,5153,Sim,Sim,40,Gestão de Tempo,Análise de Dados,215.7
+36,46,F,Ensino Fundamental,Alta,1.5,35,844,Não,Não,12,Comunicação,Gestão,323.1
+37,57,M,Ensino Médio,Alta,10.7,16,8477,Sim,Sim,74,Resiliência,Programação,452.2
+38,43,F,Ensino Superior,Alta,13.8,7,4225,Não,Sim,24,Trabalho em Equipe,TI Básico,527.0
+39,28,M,Ensino Técnico,Média,8.0,32,4671,Sim,Sim,59,Comunicação,Programação,185.9
+40,41,M,Pós-Graduação,Baixa,6.7,44,8836,Sim,Sim,76,Criatividade,Gestão,559.0
+41,39,F,Ensino Superior,Média,2.5,54,4164,Sim,Sim,34,Trabalho em Equipe,TI Básico,327.1
+42,47,M,Ensino Médio,Baixa,1.0,27,2025,Não,Não,41,Comunicação,Escritório,322.2
+43,59,F,Ensino Médio,Baixa,0.8,15,3095,Não,Não,9,Criatividade,Design,163.8
+44,26,M,Ensino Técnico,Média,11.4,58,7400,Sim,Sim,82,Liderança,Gestão,597.8
+45,54,Outro,Ensino Fundamental,Média,12.8,34,5539,Sim,Não,68,Comunicação,TI Básico,399.9
+46,50,M,Ensino Médio,Média,17.9,13,2067,Não,Sim,17,Resiliência,Programação,564.0
+47,16,F,Ensino Médio,Alta,6.4,24,2253,Sim,Sim,91,Criatividade,Design,118.7
+48,33,M,Pós-Graduação,Alta,8.8,47,8097,Sim,Não,96,Liderança,Análise de Dados,247.4
+49,29,M,Ensino Técnico,Média,0.8,40,4119,Sim,Não,74,Trabalho em Equipe,TI Básico,288.9
+50,20,F,Ensino Médio,Média,6.9,32,5011,Sim,Sim,54,Gestão de Tempo,Design,187.4
+51,34,M,Ensino Médio,Alta,13.2,4,1981,Não,Não,13,Comunicação,TI Básico,327.2
+52,31,F,Ensino Superior,Média,1.5,20,8464,Sim,Sim,80,Gestão de Tempo,Gestão,236.5
+53,40,M,Ensino Técnico,Média,7.0,59,8932,Sim,Sim,92,Criatividade,TI Básico,487.8
+54,48,M,Pós-Graduação,Alta,8.3,11,1637,Não,Sim,44,Resiliência,Escritório,341.9
+55,18,F,Ensino Médio,Média,6.1,57,1288,Sim,Não,81,Liderança,Gestão,265.4
+56,27,M,Ensino Técnico,Média,19.0,46,7802,Sim,Sim,65,Comunicação,Design,256.0
+57,23,F,Ensino Fundamental,Média,6.9,59,5063,Sim,Não,93,Gestão de Tempo,TI Básico,358.6
+58,45,M,Pós-Graduação,Alta,11.2,48,6399,Sim,Sim,88,Liderança,Gestão,230.7
+59,43,F,Ensino Médio,Baixa,4.3,1,6284,Não,Não,19,Comunicação,TI Básico,316.7
+60,53,M,Ensino Fundamental,Baixa,0.7,5,8048,Não,Não,9,Criatividade,Design,268.2
+61,47,F,Ensino Técnico,Média,4.0,36,6922,Sim,Sim,60,Resiliência,Análise de Dados,349.1
+62,22,M,Ensino Superior,Baixa,2.1,14,3350,Não,Não,12,Comunicação,TI Básico,301.5
+63,26,F,Ensino Médio,Média,15.3,11,7512,Sim,Sim,55,Trabalho em Equipe,Design,254.7
+64,31,Outro,Ensino Fundamental,Alta,6.8,18,1907,Sim,Não,83,Liderança,Gestão,589.3
+65,58,M,Pós-Graduação,Média,13.9,6,2440,Não,Sim,23,Criatividade,TI Básico,162.2
+66,40,F,Ensino Médio,Baixa,0.9,4,7800,Não,Não,7,Trabalho em Equipe,Escritório,115.9
+67,30,M,Ensino Superior,Alta,17.4,41,8292,Sim,Sim,96,Liderança,Programação,515.8
+68,29,F,Ensino Técnico,Média,4.8,52,1277,Sim,Sim,63,Comunicação,Gestão,566.2
+69,33,M,Ensino Superior,Média,3.1,7,4814,Não,Sim,27,Resiliência,TI Básico,219.7
+70,44,F,Pós-Graduação,Baixa,6.6,45,3022,Sim,Não,77,Gestão de Tempo,Design,526.5
+71,21,M,Ensino Médio,Alta,7.7,9,6174,Sim,Sim,82,Criatividade,Programação,285.4
+72,50,F,Ensino Superior,Média,2.8,4,2255,Não,Não,20,Trabalho em Equipe,TI Básico,315.0
+73,43,M,Ensino Técnico,Alta,12.4,28,7179,Sim,Sim,86,Comunicação,Análise de Dados,178.5
+74,57,F,Ensino Fundamental,Baixa,1.9,2,5664,Não,Não,6,Comunicação,TI Básico,241.9
+75,38,M,Ensino Médio,Alta,14.2,57,7060,Sim,Sim,91,Liderança,Programação,561.7
+76,36,F,Ensino Técnico,Média,11.8,35,2484,Sim,Sim,53,Trabalho em Equipe,Design,339.9
+77,18,M,Ensino Médio,Baixa,0.6,13,1612,Não,Não,10,Criatividade,Escritório,75.2
+78,48,F,Ensino Superior,Média,9.1,49,8740,Sim,Sim,85,Liderança,TI Básico,496.4
+79,19,F,Ensino Médio,Alta,7.3,31,5433,Sim,Não,80,Gestão de Tempo,Programação,223.0
+80,33,M,Ensino Fundamental,Baixa,1.3,3,2994,Não,Não,15,Comunicação,TI Básico,198.4
+81,40,M,Ensino Médio,Média,16.1,33,7544,Sim,Sim,74,Resiliência,Gestão,277.7
+82,22,F,Ensino Técnico,Média,5.9,52,5900,Sim,Não,68,Comunicação,Design,404.8
+83,54,M,Pós-Graduação,Baixa,0.8,14,4544,Não,Não,11,Trabalho em Equipe,TI Básico,93.4
+84,28,F,Ensino Superior,Alta,12.5,30,8256,Sim,Sim,95,Gestão de Tempo,Análise de Dados,389.7
+85,27,M,Ensino Médio,Média,6.4,39,7738,Sim,Sim,59,Criatividade,Escritório,344.2
+86,39,F,Ensino Técnico,Alta,13.1,55,2864,Sim,Sim,90,Resiliência,Gestão,578.3
+87,41,M,Ensino Técnico,Média,8.6,21,5497,Sim,Sim,81,Comunicação,Programação,307.0
+88,52,F,Ensino Fundamental,Baixa,3.4,12,1120,Não,Não,18,Comunicação,TI Básico,219.1
+89,25,M,Ensino Superior,Alta,15.8,38,8413,Sim,Sim,92,Trabalho em Equipe,Análise de Dados,576.2
+90,33,F,Pós-Graduação,Baixa,2.2,1,2130,Não,Não,14,Gestão de Tempo,TI Básico,130.1
+91,45,M,Ensino Técnico,Média,16.9,28,4620,Sim,Sim,64,Criatividade,Gestão,347.4
+92,19,F,Ensino Médio,Média,8.1,11,2988,Sim,Sim,70,Resiliência,Design,146.7
+93,47,M,Ensino Superior,Baixa,2.8,15,3877,Não,Não,16,Liderança,TI Básico,316.8
+94,26,F,Ensino Superior,Média,5.2,41,8411,Sim,Sim,88,Trabalho em Equipe,Análise de Dados,420.1
+95,34,M,Ensino Médio,Baixa,0.9,4,781,Não,Não,21,Comunicação,TI Básico,184.0
+96,50,F,Ensino Técnico,Alta,14.5,39,8712,Sim,Sim,96,Liderança,Gestão,475.9
+97,58,M,Pós-Graduação,Média,10.8,27,6945,Sim,Sim,73,Trabalho em Equipe,Gestão,257.8
+98,29,F,Ensino Médio,Média,5.8,45,2548,Sim,Sim,63,Gestão de Tempo,Design,204.3
+99,31,M,Ensino Superior,Baixa,3.3,17,3399,Não,Não,12,Criatividade,TI Básico,222.2
+100,46,M,Pós-Graduação,Alta,18.4,59,7480,Sim,Sim,98,Comunicação,Análise de Dados,591.1
+101,44,F,Ensino Técnico,Média,4.1,19,5884,Sim,Não,61,Trabalho em Equipe,TI Básico,362.5
+102,38,M,Ensino Médio,Alta,9.7,54,7122,Sim,Sim,89,Resiliência,Programação,515.1
+103,27,F,Ensino Superior,Média,1.8,12,845,Não,Não,28,Comunicação,Design,252.0
+104,53,M,Pós-Graduação,Média,8.5,27,6483,Sim,Sim,75,Liderança,Gestão,381.9
+105,34,F,Ensino Técnico,Alta,12.9,52,2317,Sim,Sim,92,Trabalho em Equipe,Escritório,540.2
+106,28,M,Ensino Médio,Baixa,1.3,5,1729,Não,Não,10,Criatividade,TI Básico,155.9
+107,42,F,Ensino Médio,Média,6.7,13,6302,Sim,Não,54,Resiliência,Gestão,360.6
+108,33,M,Ensino Técnico,Média,5.6,21,7420,Sim,Sim,73,Comunicação,Programação,300.8
+109,21,F,Ensino Médio,Alta,12.2,41,8229,Sim,Sim,91,Trabalho em Equipe,Design,288.5
+110,37,M,Ensino Superior,Baixa,3.4,16,3498,Não,Não,18,Comunicação,TI Básico,190.4
+111,56,F,Ensino Fundamental,Baixa,1.0,7,2094,Não,Não,9,Comunicação,Escritório,130.6
+112,32,M,Ensino Técnico,Alta,14.4,53,9120,Sim,Sim,95,Liderança,Gestão,502.2
+113,19,F,Ensino Médio,Média,6.2,20,4022,Sim,Não,71,Gestão de Tempo,Design,270.7
+114,25,M,Ensino Superior,Média,4.8,31,7439,Sim,Sim,65,Trabalho em Equipe,Programação,255.0
+115,22,F,Ensino Técnico,Baixa,0.9,3,1260,Não,Não,5,Criatividade,TI Básico,92.0
+116,49,M,Ensino Médio,Média,9.4,40,2688,Sim,Não,66,Liderança,Gestão,351.3
+117,30,F,Ensino Superior,Alta,11.5,58,7854,Sim,Sim,94,Comunicação,Análise de Dados,569.0
+118,58,M,Pós-Graduação,Média,10.3,33,6322,Sim,Sim,79,Resiliência,TI Básico,390.4
+119,33,F,Ensino Médio,Baixa,1.5,12,2399,Não,Não,17,Comunicação,Design,257.6
+120,47,M,Ensino Superior,Média,6.9,23,6904,Sim,Sim,72,Gestão de Tempo,TI Básico,288.3
+121,52,F,Ensino Técnico,Baixa,2.3,8,1882,Não,Não,13,Criatividade,Escritório,214.9
+122,46,M,Pós-Graduação,Alta,14.1,56,8021,Sim,Sim,97,Comunicação,Gestão,540.3
+123,39,F,Ensino Médio,Média,5.7,21,4210,Sim,Não,61,Trabalho em Equipe,Design,260.5
+124,33,M,Ensino Superior,Alta,11.9,42,8655,Sim,Sim,93,Gestão de Tempo,Análise de Dados,583.8
+125,28,F,Ensino Médio,Baixa,0.6,3,1444,Não,Não,6,Comunicação,TI Básico,151.0
+126,22,M,Ensino Técnico,Média,3.4,14,2500,Não,Não,23,Resiliência,Escritório,181.7
+127,30,F,Ensino Superior,Alta,12.4,46,7022,Sim,Sim,88,Comunicação,Gestão,470.1
+128,41,M,Ensino Técnico,Baixa,1.7,10,3008,Não,Não,12,Criatividade,TI Básico,201.4
+129,45,F,Pós-Graduação,Alta,8.9,39,7588,Sim,Sim,84,Liderança,Gestão,536.3
+130,49,M,Ensino Médio,Média,6.6,26,4015,Sim,Não,58,Trabalho em Equipe,Análise de Dados,277.2
+131,19,F,Ensino Médio,Alta,10.3,41,7460,Sim,Sim,89,Comunicação,Design,218.9
+132,33,M,Ensino Superior,Média,4.4,9,1890,Não,Não,31,Resiliência,TI Básico,296.5
+133,54,F,Ensino Técnico,Alta,13.6,55,8955,Sim,Sim,95,Liderança,Gestão,561.0
+134,37,M,Ensino Médio,Média,6.8,22,5330,Sim,Sim,63,Comunicação,Escritório,330.1
+135,28,F,Ensino Técnico,Baixa,1.4,6,1588,Não,Não,9,Comunicação,TI Básico,122.5
+136,42,M,Pós-Graduação,Alta,17.0,50,8720,Sim,Sim,98,Gestão de Tempo,Análise de Dados,580.6
+137,26,F,Ensino Superior,Média,7.7,29,4811,Sim,Sim,72,Trabalho em Equipe,Design,263.4
+138,20,M,Ensino Médio,Baixa,0.7,4,1399,Não,Não,11,Criatividade,Escritório,97.4
+139,48,F,Ensino Superior,Média,5.2,19,3522,Sim,Não,54,Resiliência,Gestão,311.9
+140,33,M,Ensino Médio,Alta,11.3,48,7902,Sim,Sim,91,Criatividade,Programação,560.8
+141,40,F,Ensino Técnico,Média,4.9,17,1985,Sim,Não,43,Comunicação,TI Básico,290.3
+142,59,M,Pós-Graduação,Média,16.2,56,8350,Sim,Sim,87,Liderança,Gestão,512.6
+143,32,F,Ensino Superior,Alta,14.4,52,9011,Sim,Sim,95,Comunicação,Análise de Dados,480.7
+144,46,M,Ensino Fundamental,Baixa,1.2,6,1333,Não,Não,5,Criatividade,TI Básico,142.0
+145,52,F,Ensino Superior,Média,7.9,26,4888,Sim,Sim,67,Resiliência,Design,328.1
+146,37,M,Ensino Técnico,Alta,12.8,45,7733,Sim,Sim,90,Liderança,Gestão,430.9
+147,27,Outro,Ensino Médio,Média,6.1,18,3721,Sim,Não,52,Trabalho em Equipe,TI Básico,256.3
+148,20,F,Ensino Médio,Alta,8.7,31,6050,Sim,Sim,83,Gestão de Tempo,Design,221.6
+149,58,M,Pós-Graduação,Média,13.2,43,6899,Sim,Sim,78,Comunicação,TI Básico,505.0
+150,35,F,Ensino Superior,Média,3.9,15,4055,Não,Não,34,Criatividade,TI Básico,260.0
+151,30,M,Ensino Técnico,Baixa,2.1,7,2001,Não,Não,9,Resiliência,Escritório,148.2
+152,41,F,Ensino Superior,Média,6.0,24,4292,Sim,Não,58,Comunicação,Gestão,332.4
+153,55,M,Ensino Médio,Média,4.8,11,1788,Não,Não,33,Criatividade,Design,274.6
+154,28,F,Ensino Técnico,Alta,12.0,49,7129,Sim,Sim,94,Trabalho em Equipe,Programação,569.9
+155,46,M,Pós-Graduação,Média,9.5,33,5044,Sim,Sim,73,Liderança,Gestão,442.2
+156,36,F,Ensino Médio,Baixa,1.3,3,1299,Não,Não,6,Comunicação,TI Básico,158.3
+157,32,M,Ensino Técnico,Média,7.4,20,3988,Sim,Não,60,Trabalho em Equipe,Escritório,281.5
+158,25,F,Ensino Médio,Alta,10.6,39,6522,Sim,Sim,87,Resiliência,Design,306.1
+159,21,M,Ensino Médio,Baixa,0.5,2,1110,Não,Não,8,Criatividade,TI Básico,95.2
+160,49,F,Ensino Superior,Alta,11.7,52,8444,Sim,Sim,95,Comunicação,Análise de Dados,470.3
+161,28,M,Ensino Técnico,Média,4.3,17,3321,Não,Não,25,Gestão de Tempo,TI Básico,277.6
+162,34,F,Ensino Superior,Média,5.8,29,4560,Sim,Não,63,Liderança,Gestão,244.0
+163,42,M,Ensino Médio,Alta,14.8,48,7920,Sim,Sim,93,Comunicação,Programação,512.7
+164,56,F,Ensino Técnico,Baixa,1.4,5,1422,Não,Não,6,Trabalho em Equipe,Escritório,188.5
+165,19,M,Ensino Médio,Média,7.3,23,4541,Sim,Não,70,Resiliência,Gestão,211.5
+166,33,F,Ensino Fundamental,Baixa,0.6,3,985,Não,Não,4,Criatividade,TI Básico,120.0
+167,47,M,Ensino Técnico,Média,6.9,18,3298,Sim,Não,52,Gestão de Tempo,Design,265.7
+168,52,F,Pós-Graduação,Alta,12.6,53,8561,Sim,Sim,96,Liderança,Gestão,589.4
+169,24,M,Ensino Médio,Média,4.7,15,2488,Sim,Não,57,Criatividade,TI Básico,207.4
+170,18,F,Ensino Médio,Média,8.3,37,5844,Sim,Sim,88,Trabalho em Equipe,Design,198.7
+171,37,M,Ensino Superior,Baixa,2.2,6,1780,Não,Não,12,Comunicação,Escritório,225.6
+172,41,F,Ensino Médio,Alta,13.1,46,7230,Sim,Sim,93,Resiliência,Programação,360.9
+173,29,Outro,Ensino Técnico,Média,5.9,20,4138,Sim,Não,68,Gestão de Tempo,TI Básico,295.2
+174,33,M,Ensino Superior,Alta,11.1,44,7892,Sim,Sim,92,Comunicação,Análise de Dados,520.1
+175,58,F,Pós-Graduação,Baixa,3.5,9,1999,Não,Não,16,Comunicação,TI Básico,245.4
+176,27,M,Ensino Médio,Média,6.4,24,3566,Sim,Não,61,Trabalho em Equipe,Design,289.1
+177,22,F,Ensino Superior,Alta,9.9,38,6944,Sim,Sim,85,Resiliência,Programação,231.8
+178,45,M,Ensino Técnico,Média,7.5,27,4971,Sim,Sim,76,Gestão de Tempo,Gestão,351.9
+179,30,F,Ensino Médio,Baixa,1.2,4,1280,Não,Não,8,Trabalho em Equipe,Escritório,147.3
+180,52,M,Ensino Superior,Baixa,0.9,3,1428,Não,Não,4,Criatividade,TI Básico,177.8
+181,49,F,Ensino Técnico,Média,6.7,22,4450,Sim,Não,58,Comunicação,Design,322.9
+182,33,M,Ensino Superior,Alta,12.8,48,8120,Sim,Sim,94,Resiliência,Análise de Dados,510.6
+183,20,F,Ensino Médio,Média,7.4,24,4028,Sim,Sim,73,Trabalho em Equipe,Design,198.3
+184,36,M,Ensino Médio,Baixa,1.1,5,1502,Não,Não,9,Criatividade,TI Básico,160.0
+185,43,F,Pós-Graduação,Alta,11.7,51,8564,Sim,Sim,92,Gestão de Tempo,Gestão,467.5
+186,27,M,Ensino Superior,Média,5.3,19,3988,Sim,Não,55,Comunicação,Programação,288.4
+187,58,F,Ensino Fundamental,Baixa,0.7,4,1360,Não,Não,5,Comunicação,TI Básico,142.8
+188,32,M,Ensino Técnico,Alta,13.2,46,7255,Sim,Sim,90,Resiliência,Programação,511.2
+189,25,F,Ensino Médio,Média,4.6,18,2740,Sim,Não,43,Criatividade,Design,225.7
+190,41,M,Ensino Superior,Alta,15.1,54,9044,Sim,Sim,97,Comunicação,Gestão,559.3
+191,34,F,Ensino Médio,Média,7.2,26,4103,Sim,Não,61,Resiliência,Escritório,309.5
+192,23,M,Ensino Técnico,Baixa,2.0,9,1884,Não,Não,12,Comunicação,TI Básico,177.4
+193,45,F,Ensino Superior,Alta,12.6,47,7650,Sim,Sim,93,Gestão de Tempo,Análise de Dados,498.6
+194,29,M,Ensino Médio,Média,5.4,23,3810,Sim,Não,56,Trabalho em Equipe,Gestão,260.1
+195,53,F,Pós-Graduação,Média,8.2,33,6200,Sim,Sim,71,Resiliência,Design,450.3
+196,30,M,Ensino Técnico,Alta,11.9,49,7895,Sim,Sim,92,Comunicação,Programação,540.0
+197,22,F,Ensino Médio,Alta,9.5,34,6124,Sim,Sim,85,Trabalho em Equipe,Design,210.7
+198,38,M,Ensino Superior,Média,4.7,14,2908,Não,Não,34,Resiliência,TI Básico,240.9
+199,47,F,Ensino Médio,Baixa,1.6,8,1644,Não,Não,7,Criatividade,Escritório,182.2
+200,31,M,Ensino Superior,Alta,10.6,41,7102,Sim,Sim,89,Liderança,Programação,390.5
+201,52,F,Ensino Técnico,Média,6.4,22,3866,Sim,Não,58,Resiliência,Gestão,300.4
+202,28,M,Ensino Médio,Alta,13.4,52,8544,Sim,Sim,94,Comunicação,Programação,470.8
+203,21,F,Ensino Médio,Baixa,1.9,6,1400,Não,Não,10,Comunicação,TI Básico,130.2
+204,43,M,Ensino Superior,Alta,15.0,58,8933,Sim,Sim,97,Liderança,Gestão,520.7
+205,36,F,Ensino Técnico,Média,5.9,21,3566,Sim,Não,55,Criatividade,Escritório,275.5
+206,18,M,Ensino Médio,Baixa,0.6,3,1022,Não,Não,7,Criatividade,TI Básico,95.8
+207,49,F,Pós-Graduação,Alta,14.2,50,8201,Sim,Sim,93,Trabalho em Equipe,Gestão,509.6
+208,32,M,Ensino Superior,Média,4.4,16,3310,Não,Não,30,Comunicação,TI Básico,248.4
+209,25,F,Ensino Técnico,Alta,11.8,53,7544,Sim,Sim,91,Liderança,Design,399.1
+210,41,M,Ensino Médio,Média,5.7,20,2815,Sim,Não,48,Resiliência,TI Básico,263.5
+211,33,F,Ensino Superior,Alta,10.9,39,7022,Sim,Sim,88,Gestão de Tempo,Análise de Dados,372.0
+212,57,M,Ensino Médio,Baixa,2.7,8,1664,Não,Não,11,Comunicação,Escritório,189.7
+213,24,F,Ensino Técnico,Média,6.3,27,4033,Sim,Não,62,Trabalho em Equipe,Design,242.9
+214,39,M,Ensino Superior,Alta,14.8,55,8453,Sim,Sim,95,Comunicação,Programação,498.1
+215,26,F,Ensino Médio,Média,5.0,16,2778,Sim,Não,46,Criatividade,TI Básico,212.0
+216,44,M,Ensino Fundamental,Baixa,1.3,4,1400,Não,Não,8,Comunicação,Escritório,160.4
+217,31,F,Ensino Superior,Alta,9.4,38,6510,Sim,Sim,82,Gestão de Tempo,Design,350.6
+218,53,M,Pós-Graduação,Média,8.1,26,5742,Sim,Sim,71,Liderança,Gestão,360.7
+219,22,F,Ensino Médio,Alta,11.6,49,7055,Sim,Sim,90,Resiliência,Design,289.7
+220,48,M,Ensino Técnico,Média,4.8,15,2400,Não,Não,34,Criatividade,TI Básico,229.4
+221,35,F,Ensino Superior,Média,6.1,18,3155,Sim,Não,57,Comunicação,Escritório,265.2
+222,29,M,Pós-Graduação,Alta,15.5,56,8899,Sim,Sim,96,Trabalho em Equipe,Análise de Dados,522.2
+223,19,F,Ensino Médio,Baixa,0.7,5,1220,Não,Não,6,Comunicação,TI Básico,110.5
+224,33,M,Ensino Técnico,Média,6.4,22,3550,Sim,Não,59,Gestão de Tempo,Design,252.1
+225,40,F,Ensino Superior,Alta,12.9,48,7640,Sim,Sim,93,Liderança,Gestão,480.9
+226,56,M,Ensino Médio,Média,3.1,14,2223,Não,Não,20,Resiliência,Escritório,240.0
+227,28,F,Ensino Técnico,Baixa,1.6,7,1450,Não,Não,11,Criatividade,TI Básico,138.8
+228,46,M,Ensino Superior,Média,7.2,23,3604,Sim,Não,54,Trabalho em Equipe,Design,260.3
+229,50,F,Pós-Graduação,Alta,11.7,52,8124,Sim,Sim,95,Comunicação,Gestão,520.6
+230,37,M,Ensino Técnico,Média,6.8,19,2990,Sim,Não,48,Criatividade,TI Básico,271.7
+231,24,F,Ensino Superior,Alta,9.0,37,6205,Sim,Sim,87,Gestão de Tempo,Design,300.1
+232,31,M,Ensino Médio,Baixa,2.4,8,1622,Não,Não,14,Trabalho em Equipe,TI Básico,188.4
+233,60,F,Ensino Técnico,Média,6.5,20,3055,Sim,Não,52,Comunicação,Escritório,260.8
+234,29,M,Ensino Superior,Alta,13.6,49,7808,Sim,Sim,92,Resiliência,Programação,502.0
+235,34,F,Ensino Médio,Média,4.8,17,2820,Sim,Não,46,Gestão de Tempo,Design,233.2
+236,21,M,Ensino Técnico,Baixa,0.9,3,1188,Não,Não,7,Criatividade,TI Básico,160.1
+237,39,F,Ensino Superior,Alta,12.4,46,7400,Sim,Sim,91,Liderança,Gestão,470.4
+238,27,M,Ensino Médio,Média,6.1,21,3480,Sim,Não,57,Comunicação,Escritório,240.9
+239,53,F,Pós-Graduação,Alta,14.0,55,8244,Sim,Sim,95,Comunicação,Gestão,519.5
+240,31,M,Ensino Técnico,Média,5.3,19,2775,Sim,Não,43,Trabalho em Equipe,TI Básico,244.0
+241,26,F,Ensino Médio,Alta,10.5,36,6002,Sim,Sim,85,Criatividade,Design,213.3
+242,49,M,Ensino Superior,Média,7.0,26,4144,Sim,Não,61,Resiliência,Gestão,270.5
+243,34,F,Ensino Técnico,Alta,11.8,52,7566,Sim,Sim,92,Trabalho em Equipe,Programação,390.4
+244,18,M,Ensino Médio,Baixa,0.8,4,1289,Não,Não,6,Criatividade,TI Básico,99.4
+245,57,F,Ensino Superior,Alta,12.6,48,7955,Sim,Sim,94,Gestão de Tempo,Gestão,450.6
+246,30,M,Ensino Técnico,Média,4.6,15,2448,Sim,Não,37,Liderança,TI Básico,230.9
+247,21,F,Ensino Médio,Média,6.2,23,3410,Sim,Não,51,Comunicação,Design,198.6
+248,38,M,Pós-Graduação,Média,9.4,32,5522,Sim,Sim,70,Resiliência,Gestão,362.4
+249,29,F,Ensino Técnico,Alta,10.9,38,6233,Sim,Sim,89,Trabalho em Equipe,Programação,310.6
+250,41,M,Ensino Superior,Média,5.8,20,2950,Sim,Não,42,Comunicação,TI Básico,260.3
